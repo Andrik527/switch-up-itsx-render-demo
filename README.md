@@ -6,7 +6,7 @@ Demo web jugable exportada desde Godot 4.7.2. La interfaz del navegador está he
 
 ## Publicar
 
-Pulsa el botón y confirma la creación del Static Site. Si el repositorio sigue privado, Render debe tener acceso a él mediante su GitHub App. La configuración está en `render.yaml` y publica `build/iphone_demo`.
+El repositorio es público para que Render pueda leerlo. Pulsa el botón y confirma la creación del Static Site. La configuración está en `render.yaml` y publica `build/iphone_demo`.
 
 El archivo del juego pesa unos 130 MB y se almacena con Git LFS. Incluye `index.pck`, `index.wasm`, `index.js` y los archivos de la demo al clonar o desplegar el repositorio.
 
