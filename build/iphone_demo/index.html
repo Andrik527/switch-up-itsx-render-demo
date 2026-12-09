@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <title>SWITCH-UP ITSX · Protocolo Zero</title>
+  <link rel="icon" type="image/png" href="index.icon.png">
+  <link rel="apple-touch-icon" href="index.apple-touch-icon.png">
+  <link rel="stylesheet" href="demo.css">
+  <script src="index.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="SWITCH-UP ITSX">
+        <span class="brand-mark" aria-hidden="true">SU</span>
+        <span class="brand-copy"><strong>SWITCH-UP <span>ITSX</span></strong><small>PROTOCOLO ZERO</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="runtime-pill"><i id="runtime-dot"></i><span id="runtime-state">PREPARANDO DEMO</span></span>
+        <button id="fullscreen-button" class="fullscreen-button" type="button" aria-label="Abrir en pantalla completa">
+          <span aria-hidden="true">⛶</span><span class="button-label">Pantalla completa</span>
+        </button>
+      </div>
+    </header>
+    <main class="main-content">
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow"><span></span> DEMO JUGABLE · GODOT WEB</p>
+          <h1>Protocolo <em>Zero</em></h1>
+          <p class="lede">El ITSX quedó aislado. Alterna entre el Lobo, la Ingeniera y el Técnico para reparar el campus y detener a NEXUS.</p>
+        </div>
+        <aside class="controls-card" aria-label="Controles">
+          <div class="controls-heading"><span class="keycap">⌨</span><strong>CONTROLES</strong></div>
+          <p><b>A / D</b> mover <span>·</span> <b>Espacio</b> saltar <span>·</span> <b>E</b> interactuar</p>
+          <p><b>1 / 2 / 3</b> cambiar rol <span>·</span> <b>Shift</b> correr <span>·</span> <b>Esc</b> pausa</p>
+          <small>En móvil, usa los controles táctiles que aparecen durante cada nivel.</small>
+        </aside>
+      </section>
+      <section id="game-card" class="game-card" aria-label="Juego SWITCH-UP ITSX">
+        <div class="game-toolbar">
+          <div class="game-label"><i class="live-dot"></i><span>SESIÓN DE JUEGO</span><span class="toolbar-divider">/</span><span id="load-label">Cargando recursos del juego…</span></div>
+          <span class="resolution-label">1280 × 720</span>
+        </div>
+        <div id="screen-wrap" class="screen-wrap">
+          <canvas id="canvas" width="1280" height="720" aria-label="Juego SWITCH-UP ITSX: Protocolo Zero"></canvas>
+          <div id="status" class="status-overlay" role="status" aria-live="polite">
+            <div class="loader-card">
+              <img id="status-splash" src="index.png" alt="" class="loader-image">
+              <div class="loader-copy">
+                <span class="loader-kicker">SWITCH-UP ITSX</span>
+                <strong id="loading-title">Iniciando el juego</strong>
+                <p>Descargando y preparando los archivos de la demo.</p>
+                <progress id="status-progress" max="1"></progress>
+                <div id="status-notice" role="alert"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="game-foot">
+          <span>CAMPAÑA <b>9 NIVELES</b></span>
+          <span>CAMBIA DE PERSONAJE PARA RESOLVER CADA RETO</span>
+          <span>DEMO WEB <b>SWITCH-UP</b></span>
+        </div>
+      </section>
+      <p class="privacy-note">La partida y el progreso se guardan en el almacenamiento local del navegador. Esta demo no necesita iniciar sesión.</p>
+    </main>
+    <footer class="page-footer">
+      <span>SWITCH-UP ITSX: PROTOCOLO ZERO</span>
+      <span>Una aventura educativa de plataformas 2D</span>
+    </footer>
+  </div>
+</body>
+</html>

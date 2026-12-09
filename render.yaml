@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: switch-up-itsx-demo
+    runtime: static
+    buildCommand: echo "Godot web export is already included"
+    staticPublishPath: ./build/iphone_demo
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=3600
